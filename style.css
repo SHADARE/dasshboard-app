@@ -1,0 +1,129 @@
+body {
+    background-color: #121212;
+    color: #e0e0e0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+header {
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 2.5em;
+    font-weight: bold;
+    text-align: center;
+}
+
+main {
+    width: 90%;
+    max-width: 800px;
+    background-color: #1e1e1e;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.chart-container {
+    position: relative;
+    height: 400px;
+}
+
+#loadingMessage {
+    text-align: center;
+    font-size: 1.2em;
+    padding: 20px;
+}
+
+canvas {
+    color: #e0e0e0;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.controls label {
+    font-size: 1em;
+    font-weight: bold;
+}
+
+.controls select {
+    background-color: #1e1e1e;
+    color: #e0e0e0;
+    border: 1px solid #444;
+    padding: 8px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.metrics {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    border-bottom: 1px solid #333;
+    margin-bottom: 20px;
+}
+
+.metric-item {
+    text-align: center;
+}
+
+.metric-label {
+    display: block;
+    font-size: 0.9em;
+    color: #a0a0a0;
+    margin-bottom: 5px;
+}
+
+.metric-value {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.positive {
+    color: #4caf50;
+}
+
+.negative {
+    color: #f44336;
+}
+
+
+/* Media Queries for Responsiveness */
+@media (max-width: 768px) {
+    body {
+        justify-content: flex-start; /* Align content to the top on small screens */
+    }
+
+    h1 {
+        font-size: 1.8em; /* Make the title smaller */
+    }
+
+    .controls,
+    .metrics {
+        flex-direction: column; /* Stack controls and metrics vertically */
+        gap: 10px; /* Reduce gap between items */
+    }
+
+    .metrics {
+        padding: 10px 0; /* Adjust padding */
+    }
+
+    .metric-value {
+        font-size: 1.2em; /* Make metric values smaller */
+    }
+
+    .chart-container {
+        height: 300px; /* Reduce chart height on smaller screens */
+    }
+}

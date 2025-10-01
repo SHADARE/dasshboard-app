@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Crypto Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Interactive Crypto Dashboard</h1>
+    </header>
+
+    <div class="controls">
+        <label for="cryptoSelect">Cryptocurrency:</label>
+        <select id="cryptoSelect">
+            <option value="bitcoin" selected>Bitcoin</option>
+            <option value="ethereum">Ethereum</option>
+            <option value="dogecoin">Dogecoin</option>
+        </select>
+
+        <label for="timeframeSelect">Time Frame:</label>
+        <select id="timeframeSelect">
+            <option value="7" selected>Last 7 Days</option>
+            <option value="30">Last 30 Days</option>
+            <option value="90">Last 90 Days</option>
+            <option value="365">Last Year</option>
+        </select>
+    </div>
+
+    <main>
+        <div class="metrics">
+            <div class="metric-item">
+                <span class="metric-label">Current Price</span>
+                <span id="currentPrice" class="metric-value">-</span>
+            </div>
+            <div class="metric-item">
+                <span class="metric-label">24h Change</span>
+                <span id="priceChange" class="metric-value">-</span>
+            </div>
+            <div class="metric-item">
+                <span class="metric-label">Market Cap</span>
+                <span id="marketCap" class="metric-value">-</span>
+            </div>
+        </div>
+        
+        <div class="chart-container">
+            <canvas id="priceChart"></canvas>
+        </div>
+        <div id="loadingMessage">Loading data...</div>
+    </main>
+    
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
